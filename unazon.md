@@ -4,7 +4,7 @@
 
 昔、amazon の段ボールに文字を足して mamazon ってのにした人が居たじゃないですか、なので、unazon… ただそれだけです。
 
-[unazon)(/images/unazon.jpg)
+![unazon](/images/unazon.jpg)
 
 以上。
 
