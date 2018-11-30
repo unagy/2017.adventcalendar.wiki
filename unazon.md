@@ -4,7 +4,8 @@
 
 昔、amazon の段ボールに文字を足して mamazon ってのにした人が居たじゃないですか、なので、unazon… ただそれだけです。
 
-![unazon](/images/unazon.jpg)
+
+[[ https://github.com/unagy/2017.adventcalendar/blob/master/images/unazon.jpg | height = 300px ]]
 
 以上。
 
